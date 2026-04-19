@@ -1,0 +1,28 @@
+# runtime data — the crawler creates this; never commit
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# smoke-test site used during local dev
+site/
+/tmp/
+
+# virtualenvs (not needed — stdlib only — but just in case)
+.venv/
+venv/
+env/
